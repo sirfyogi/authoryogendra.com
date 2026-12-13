@@ -1,0 +1,40 @@
+# robots.txt for https://authoryogendra.com/
+# Search Engines & AI Answer Engines (SEO + AEO)
+
+User-agent: *
+Allow: /
+
+# OpenAI / ChatGPT Search & Crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+# Anthropic / Claude
+User-agent: ClaudeBot
+Allow: /
+
+# Google Search & Gemini / AI Overviews
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Apple / Bing
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://authoryogendra.com/sitemap.xml
+LLMs: https://authoryogendra.com/llms.txt
